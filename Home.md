@@ -5,6 +5,7 @@ Welcome to the JavaScript wiki!
 2. Difference between var and let in JavaScript : https://completejavascript.com/phan-biet-var-va-let-trong-javascript/ 
 * Cấu trúc rẽ nhánh
 * Cấu trúc lặp
+1. Loop through an array : https://stackoverflow.com/questions/3010840/loop-through-an-array-in-javascript
 # Hàm, Tham số và Sự kiện
 * Hàm và tham số
 * Sự kiện
