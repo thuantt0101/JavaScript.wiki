@@ -1,0 +1,20 @@
+Welcome to the JavaScript wiki!
+# Các khái niệm cơ bản JS
+* Kiểu dữ liệu, biến, hằng, toán tử biểu thức
+* Cấu trúc rẽ nhánh
+* Cấu trúc lặp
+# Hàm, Tham số và Sự kiện
+* Hàm và tham số
+* Sự kiện
+# Đối tượng,Mảng-Các thao tác cơ bản và nâng cao
+* Đối tượng và các phương thức cơ bản
+* Mảng và các thao tác cơ bản, nâng cao
+# DOM và tương tác DOM bằng Jquery
+* DOM và tương tác bằng JS thuần
+* DOM và tương tác bằng jQuery
+* Thực hành xây dựng đồng hồ đếm giờ
+# Labs - Card Matching Game
+* Xây dựng chức năng cho game card - matching
+# Nâng cao - ES6
+* let và const
+* arrow function và parameters
