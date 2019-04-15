@@ -6,6 +6,7 @@ Welcome to the JavaScript wiki!
 * Cấu trúc rẽ nhánh
 * Cấu trúc lặp
 1. Loop through an array : https://stackoverflow.com/questions/3010840/loop-through-an-array-in-javascript
+2. Convert an object to array and loop through the array : https://zellwk.com/blog/looping-through-js-objects/
 # Hàm, Tham số và Sự kiện
 * Hàm và tham số
 * Sự kiện
