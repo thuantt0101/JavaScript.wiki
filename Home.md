@@ -1,6 +1,7 @@
 Welcome to the JavaScript wiki!
 # Các khái niệm cơ bản JS
 * Kiểu dữ liệu, biến, hằng, toán tử biểu thức
+`https://techmaster.vn/posts/35025/tim-hieu-cac-kieu-du-lieu-trong-javascript`
 * Cấu trúc rẽ nhánh
 * Cấu trúc lặp
 # Hàm, Tham số và Sự kiện
