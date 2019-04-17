@@ -15,3 +15,48 @@ Object.values(obj) – returns an array of values.
 Object.entries(obj) – returns an array of [key, value] pairs.
 
 `
+# Example
+`
+/**
+ *Context: Declare object
+ *Insert data for object
+ *loop through object and print the value of object 
+ */
+
+function Hello() {
+	document.writeln("Hello JavaScript" + "<br>");
+	
+	document.writeln("==================================" + "<br>");
+
+}
+
+Hello()
+
+//1.1 initialize object
+var personObject= {
+	firstName : "Tran",
+	lastName: "Thuan"	
+}
+
+//1.2 Convert object to array
+var personObjectArrayKey = Object.keys(personObject)
+var personObjectArrayValue  = Object.values(personObject)
+var personObjectEntire= Object.entries(personObject)
+
+//1.3 loop over an array
+for(var o in personObjectArrayKey){
+	document.writeln(personObjectArrayKey[o] + "<br>");	
+}
+
+document.writeln("==================================" + "<br>");
+
+for(var o in personObjectArrayValue){
+	document.writeln(personObjectArrayValue[o] + "<br>");
+}
+
+document.writeln("==================================" + "<br>");
+
+for(var o in personObjectEntire){
+	document.writeln(personObjectEntire[o]+"<br>");
+}
+`
