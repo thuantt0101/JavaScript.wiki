@@ -1,4 +1,5 @@
 # initialize Object
+* Link: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/entries
 `var emptyObject={};
 
 var personObject= {
