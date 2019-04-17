@@ -22,6 +22,19 @@ const obj = { foo: 'bar', baz: 42 };
 const map = new Map(Object.entries(obj));
 console.log(map); // Map { foo: "bar", baz: 42 }
 `
+* Example
+`
+//1.1 initialize object
+const obj ={
+		Ho:"Tran",
+		Ten: "Thanh Thuan"
+}
+//1.2 Converting an Object to a Map
+const map = new Map(Object.entries(obj));
+
+//Log to console window
+console.log(map);
+`
 # Example
 `
 /**
