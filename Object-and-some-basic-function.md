@@ -16,6 +16,12 @@ Object.values(obj) – returns an array of values.
 Object.entries(obj) – returns an array of [key, value] pairs.
 
 `
+# Converting an Object to a Map 
+`
+const obj = { foo: 'bar', baz: 42 }; 
+const map = new Map(Object.entries(obj));
+console.log(map); // Map { foo: "bar", baz: 42 }
+`
 # Example
 `
 /**
