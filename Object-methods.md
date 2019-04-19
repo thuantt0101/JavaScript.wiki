@@ -14,7 +14,7 @@ var myDog = {
 //call method in javascript
 myDog.bark();//Meo Meo
 `
-3.  Example 2
+3. Example 2
 `
 var bone = {
     weight : 0.5
