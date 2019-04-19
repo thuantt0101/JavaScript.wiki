@@ -1,7 +1,8 @@
 # Objects method
 * When we call method in javascript
 1. When function in an object as a propertity of object.
-2. Example 1
+# Examples
+*  Example 1
 `
 var myDog = {
     name:"my dog",
@@ -14,7 +15,7 @@ var myDog = {
 //call method in javascript
 myDog.bark();//Meo Meo
 `
-3. Example 2
+* Example 2
 `
 var bone = {
     weight : 0.5
