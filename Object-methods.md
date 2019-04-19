@@ -3,6 +3,7 @@
 1. When function in an object as a propertity of object.
 # Examples
 *  Example 1
+1. Declare an object
 `
 var myDog = {
     name:"my dog",
@@ -11,10 +12,10 @@ var myDog = {
     console.log('Meo Meo');
     }
 }
-
-//call method in javascript
-myDog.bark();//Meo Meo
 `
+2. Call method in javascipt
+myDog.bark();//Meo Meo
+
 * Example 2
 `
 var bone = {
