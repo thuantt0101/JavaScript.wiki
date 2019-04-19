@@ -1,3 +1,3 @@
 # for...of
 > abc
-aasas
+> 
