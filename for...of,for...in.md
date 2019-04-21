@@ -1,11 +1,9 @@
 # for...of
-> var employees= [ {name:'Thuan',age:20},{name:'thanh',age:21},{name:'tran',age:22}]
-***
-> for(var employee of employees){
-***
-> console.log(employee['name'],employee['age']);
+```var employees= [ {name:'Thuan',age:20},{name:'thanh',age:21},{name:'tran',age:22}]
+ for(var employee of employees){
+ console.log(employee['name'],employee['age']);
 }
-***
+```
 
 * example
 `
