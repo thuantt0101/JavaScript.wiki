@@ -6,7 +6,7 @@
 ```
 
 * example
-`
+```
 var employees= [
     {name:'Thuan',age:20},
     {name:'thanh',age:21},
@@ -23,9 +23,9 @@ for(var employee of employees){
 }
 
 document.getElementById('contact-list').innerHTML=content;
-`
+```
 # for...in : loop for key in object
-`
+```
 var myDog={
     name:'Dan',
     age:1,
@@ -37,4 +37,4 @@ for(var key in myDog){
 }
 
 
-`
+```
