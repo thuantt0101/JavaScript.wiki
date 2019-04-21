@@ -4,7 +4,7 @@
 # Examples
 *  Example 1
 1. Declare an object
-`
+```
 var myDog = {
     name:"my dog",
     age:1,
@@ -12,12 +12,12 @@ var myDog = {
     console.log('Meo Meo');
     }
 }
-`
+```
 2. Call method in javascipt
 myDog.bark();//Meo Meo
 
 * Example 2
-`
+```
 var bone = {
     weight : 0.5
 }
@@ -43,4 +43,4 @@ myDog.eat(bone);
 console.log('after eating',myDog.weight);
 
 
-`
+```
